@@ -15,7 +15,7 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 I am a **BS Artificial Intelligence** student, passionate about exploring and building intelligent systems. My primary focus is Artificial Intelligence, with a growing interest in developing practical AI-powered applications and solving real-world problems through technology.
 
@@ -23,19 +23,21 @@ I enjoy exploring how AI works, experimenting with emerging technologies, and tr
 
 ---
 
-## 🔭 Areas of Interest
+## Areas of Interest
 
-| | |
-|---|---|
-| 🧠 Artificial Intelligence | 🤖 AI Agents & Agentic AI |
-| 📊 Machine Learning & Deep Learning | 📚 Retrieval-Augmented Generation (RAG) |
-| ✨ Generative AI & LLMs | 💬 Natural Language Processing |
-| 👁️ Computer Vision | ⚙️ AI Automation |
-| 🔐 AI Security & Cybersecurity | |
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-D2F0E0?style=for-the-badge)
+![Machine Learning and Deep Learning](https://img.shields.io/badge/Machine_Learning_%26_Deep_Learning-D2F0E0?style=for-the-badge)
+![Generative AI and LLMs](https://img.shields.io/badge/Generative_AI_%26_LLMs-D2F0E0?style=for-the-badge)
+![AI Agents and Agentic AI](https://img.shields.io/badge/AI_Agents_%26_Agentic_AI-D2F0E0?style=for-the-badge)
+![Retrieval-Augmented Generation](https://img.shields.io/badge/Retrieval--Augmented_Generation_%28RAG%29-D2F0E0?style=for-the-badge)
+![Natural Language Processing](https://img.shields.io/badge/Natural_Language_Processing-D2F0E0?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-D2F0E0?style=for-the-badge)
+![AI Automation](https://img.shields.io/badge/AI_Automation-D2F0E0?style=for-the-badge)
+![AI Security and Cybersecurity](https://img.shields.io/badge/AI_Security_%26_Cybersecurity-D2F0E0?style=for-the-badge)
 
 ---
 
-## 🛠️ Technical Skills & Tools
+## Technical Skills & Tools
 
 **Programming**
 
@@ -62,22 +64,17 @@ I enjoy exploring how AI works, experimenting with emerging technologies, and tr
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-| Project | Description |
-|---|---|
-| 🛡️ **NetGuard** | An AI-powered network reconnaissance and vulnerability analysis platform that combines Nmap scanning, real-time CVE intelligence, and LLM-based security insights. |
-| 🔍 **TruthLens** | A deep learning-based deepfake detection system leveraging ResNet18 to identify AI-generated images and distinguish synthetic content from authentic visuals. |
-| ♟️ **Gambit AI** | An intelligent chess engine implementing Minimax, Alpha-Beta Pruning, and heuristic evaluation to explore strategic decision-making in adversarial environments. |
-| 🐴 **Knight Guard** | A lightweight Linux-based SOC monitoring tool designed to analyze authentication logs, detect suspicious SSH activity, and identify potential security threats. |
-| 🔒 **RAGLock** | A Retrieval-Augmented Generation project integrating semantic search, vector databases, and large language models to deliver context-aware AI responses. |
-| 🛒 **Money Heist** | A full-stack e-commerce application featuring secure authentication, role-based dashboards, product management, shopping cart functionality, and order processing. |
-| 🗝️ **AegisVault** | An assembly-based information security project combining bitwise encryption and image steganography to demonstrate secure message encoding and concealed data transmission. |
-| 👻 **GhostPixel** | _[GHOSTPIXEL DESCRIPTION - add one or two lines here]_ |
+<div align="center">
+
+<img src="projects.svg" alt="Featured projects: NetGuard, TruthLens, Gambit AI, Knight Guard, RAGLock, ThreatLens and GhostPixel" width="100%"/>
+
+</div>
 
 ---
 
-## 🎯 Current Goals
+## Current Goals
 
 - Strengthen my foundations in Artificial Intelligence and Machine Learning
 - Develop practical AI and Agentic AI projects
@@ -88,13 +85,13 @@ I enjoy exploring how AI works, experimenting with emerging technologies, and tr
 
 ---
 
-## 🔐 Beyond AI
+## Beyond AI
 
 I am also interested in **Cybersecurity**, particularly the intersection of AI and security, including AI Security and Machine Learning Security.
 
 ---
 
-## 💭 My Philosophy
+## My Philosophy
 
 I believe in learning by building, experimenting, questioning, and continuously improving.
 
@@ -106,7 +103,7 @@ I believe in learning by building, experimenting, questioning, and continuously 
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -117,7 +114,7 @@ I believe in learning by building, experimenting, questioning, and continuously 
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 I am always open to collaboration, open-source work, and conversations about AI and security.
 
