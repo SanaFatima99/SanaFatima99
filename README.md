@@ -17,9 +17,11 @@
 
 ## About Me
 
-I am a **BS Artificial Intelligence** student, passionate about exploring and building intelligent systems. My primary focus is Artificial Intelligence, with a growing interest in developing practical AI-powered applications and solving real-world problems through technology.
+<div align="center">
 
-I enjoy exploring how AI works, experimenting with emerging technologies, and transforming ideas into functional projects.
+<img src="about.svg" alt="I am a BS Artificial Intelligence student, passionate about exploring and building intelligent systems." width="100%"/>
+
+</div>
 
 ---
 
@@ -93,11 +95,9 @@ I am also interested in **Cybersecurity**, particularly the intersection of AI a
 
 ## My Philosophy
 
-I believe in learning by building, experimenting, questioning, and continuously improving.
-
 <div align="center">
 
-**Explore. Learn. Build. Innovate.**
+<img src="philosophy.svg" alt="My philosophy: curiosity over assumptions, consistency over perfection, practical learning over theory. Keep asking. Keep learning. Keep building. Stay blessed." width="100%"/>
 
 </div>
 
@@ -109,6 +109,20 @@ I believe in learning by building, experimenting, questioning, and continuously 
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=SanaFatima99&show_icons=true&hide_border=false&bg_color=0B1220&title_color=A0C6AF&text_color=D2F0E0&icon_color=A0C6AF&border_color=1F2A3C" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanaFatima99&layout=compact&bg_color=0B1220&title_color=A0C6AF&text_color=D2F0E0&border_color=1F2A3C" alt="Top languages" />
+
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SanaFatima99/SanaFatima99/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SanaFatima99/SanaFatima99/output/github-snake.svg" />
+  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/SanaFatima99/SanaFatima99/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
